@@ -1,4 +1,7 @@
 *** Settings ***
+Library     SeleniumLibrary
+Resource    ../steps/login_steps.robot
+Variables   ../../variables/env_variables.py
 Suite Setup    Setup Browser
 Suite Teardown    Close All Browsers
 
