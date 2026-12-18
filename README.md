@@ -15,7 +15,7 @@ escalável e colaborativa.
 |---|---|
 | [`guia-bdd-robot/`](guia-bdd-robot/README.md) | Guia prático: Gherkin + Robot, separação cenário/implementação, CI com GitHub Actions |
 | [`guia-bdd-robot/robot-bdd-template/robot-bdd/`](guia-bdd-robot/robot-bdd-template/robot-bdd/) | Template de projeto (features, suites, keywords, resources, requirements) |
-| [``](README.md) | Curso completo: README detalhado, [`docs/`](docs/) (programa, slides, cheatsheet, exercícios), suíte de exemplo em [`tests/`](tests/) |
+| [`docs/` + `tests/`](docs/) | Curso completo: README detalhado, [`docs/`](docs/) (programa, slides, cheatsheet, exercícios), suíte de exemplo em [`tests/`](tests/) |
 | [`external/`](external/) | Projetos de referência que fundamentaram o curso (`curso-robot`, `robot-framework-organo`) |
 
 ## Conceitos trabalhados
